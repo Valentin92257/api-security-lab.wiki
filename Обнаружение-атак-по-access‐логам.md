@@ -211,3 +211,11 @@ public class AccessLogFilter extends OncePerRequestFilter {
     }
 }
 ```
+
+## Список источников
+
+1. Структура access-лога и методы обнаружения атак.
+   URL: https://itcodik.com/article/kak-chitat-logi-servera-i-nahodit-ataki
+2. Анализ веб-логов для защиты сервисов.
+   URL: https://bi.zone/expertise/ready-set-soc/analiz-veb-logov-pervyy-shag-k-zashchite-infrastruktury/
+3. Формат NGINX access-лога combined. URL: https://nginx.org/ru/docs/http/ngx_http_log_module.html#log_format
